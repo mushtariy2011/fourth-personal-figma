@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+IE:wght@100..400&display=swap');
+
+
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #4C3D74;
+  width: 1686px;
+  height: 70px;
+}
+.nav__links{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.nav__links--link{
+  color: white;
+  display: flex;
+  align-items: center;
+justify-content: center;
+  font-family: "Playwrite IE", cursive;
+  font-weight: 700;
+  font-size: 14px;
+}
+.hero{
+  width: 1686px;
+  height: 700px;
+    background-color: #4C3D74;
+    display: flex;
+    align-items: center;
+    justify-content:space-around ;
+}
+.hero__text{
+  color: white; 
+  line-height: 2;
+   width: 700px;
+}
+.hero__text--title{
+   font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 50px;
+  
+
+}
+
+.hero__text--subtitle{
+font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 20px;
+}
+
+.text__btns--btn{
+  width: 245px;
+  height: 60px;
+  font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 16px;
+   border-radius: 30px;
+   border:solid 5px;
+   border-color: #A387C4;
+   background-color: transparent;
+   color: white;
+}
+.text__btns--first{
+background-color:#A387C4;
+   color: white;
+     width: 245px;
+  height: 60px;
+  font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 16px;
+   border-radius: 30px;
+
+}
+.divs{
+width: 1686px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+.divs__title{
+   font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 50px; 
+   color: #504178;
+}
+.divs__text{
+  display: flex;
+
+}
+.divs__text--title{
+     font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 20px; 
+color: #4C3D74;
+}
+.divs__text--btn{
+  background-color:#A387C4;
+   color: white;
+     width: 245px;
+  height: 60px;
+  font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 16px;
+   border-radius: 30px;
+   margin-left: 350px;
+}
+.present{
+  width: 1686px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #4C3D74;
+}
+.present__title{
+      font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 50px;
+   color: white; 
+}
+.present__first{
+  margin-left:  90px;
+  margin-bottom: 20px;
+}
+.table{
+   width: 1686px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.table__title{
+       font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 30px;
+        color: #504178;
+}
+.maria{
+     width: 1686px;
+  height: 700px;
+  display: flex;
+  background-color: #504178;
+
+  align-items: center;
+  justify-content: center;
+}
+.maria__text{
+  width: 800px;
+      font-family: "Playwrite IE", cursive;
+
+}
+.maria__text--title{
+   font-weight: 700;
+   font-size: 30px;
+   padding-left: 100px;
+}
+.again{
+     width: 1686px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.again__title{
+   font-family: "Playwrite IE", cursive;
+   font-weight: 700;
+   font-size: 30px;
+        color: #504178;
+}
+footer{
+       width: 1686px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 400px;
+  background-color: #504178;
+}
+.first__links--link{
+  color: white;
+}
+.second__links--link{
+  color: white;
+}
+
+.third__links--link{
+  color: white;
+}
